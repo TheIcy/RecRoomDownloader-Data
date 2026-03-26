@@ -1,0 +1,2074 @@
+[
+  {
+    "BuildDate": "11 March 2026 - 15:22:28 UTC",
+    "ManifestId": "661297060255129083"
+  },
+  {
+    "BuildDate": "10 February 2026 - 03:54:21 UTC",
+    "ManifestId": "8084364846408833108"
+  },
+  {
+    "BuildDate": "22 January 2026 - 03:57:11 UTC",
+    "ManifestId": "4481515854550855182"
+  },
+  {
+    "BuildDate": "9 January 2026 - 18:28:37 UTC",
+    "ManifestId": "4119355694530669499"
+  },
+  {
+    "BuildDate": "6 January 2026 - 03:53:34 UTC",
+    "ManifestId": "8170740399094045439"
+  },
+  {
+    "BuildDate": "8 December 2025 - 04:00:30 UTC",
+    "ManifestId": "4087482288272916117"
+  },
+  {
+    "BuildDate": "3 December 2025 - 00:54:36 UTC",
+    "ManifestId": "1575219647815408492"
+  },
+  {
+    "BuildDate": "2 December 2025 - 03:58:18 UTC",
+    "ManifestId": "4180503790721825891"
+  },
+  {
+    "BuildDate": "10 November 2025 - 04:35:41 UTC",
+    "ManifestId": "3646542717021497857"
+  },
+  {
+    "BuildDate": "27 October 2025 - 15:10:58 UTC",
+    "ManifestId": "337786162060137721"
+  },
+  {
+    "BuildDate": "22 October 2025 - 03:00:51 UTC",
+    "ManifestId": "7169438661392841727"
+  },
+  {
+    "BuildDate": "17 October 2025 - 02:57:02 UTC",
+    "ManifestId": "5388506239382367453"
+  },
+  {
+    "BuildDate": "15 October 2025 - 02:58:50 UTC",
+    "ManifestId": "8319517313915785243"
+  },
+  {
+    "BuildDate": "8 October 2025 - 03:08:14 UTC",
+    "ManifestId": "1418906901253545526"
+  },
+  {
+    "BuildDate": "2 October 2025 - 17:49:42 UTC",
+    "ManifestId": "6772702290242464450"
+  },
+  {
+    "BuildDate": "23 September 2025 - 03:01:43 UTC",
+    "ManifestId": "2657302048456713518"
+  },
+  {
+    "BuildDate": "19 August 2025 - 03:05:32 UTC",
+    "ManifestId": "5466215512543998100"
+  },
+  {
+    "BuildDate": "12 August 2025 - 23:36:20 UTC",
+    "ManifestId": "5207631570671408651"
+  },
+  {
+    "BuildDate": "12 August 2025 - 02:48:24 UTC",
+    "ManifestId": "2184557283794062898"
+  },
+  {
+    "BuildDate": "5 August 2025 - 18:19:31 UTC",
+    "ManifestId": "5520001881224031112"
+  },
+  {
+    "BuildDate": "5 August 2025 - 02:50:07 UTC",
+    "ManifestId": "4076191025518986358"
+  },
+  {
+    "BuildDate": "29 July 2025 - 02:58:32 UTC",
+    "ManifestId": "7899039937464568984"
+  },
+  {
+    "BuildDate": "19 July 2025 - 02:45:25 UTC",
+    "ManifestId": "1151455856673601091"
+  },
+  {
+    "BuildDate": "15 July 2025 - 02:55:20 UTC",
+    "ManifestId": "8664154683846864732"
+  },
+  {
+    "BuildDate": "8 July 2025 - 03:06:28 UTC",
+    "ManifestId": "5784366418961596444"
+  },
+  {
+    "BuildDate": "1 July 2025 - 03:00:23 UTC",
+    "ManifestId": "7447577248175360966"
+  },
+  {
+    "BuildDate": "24 June 2025 - 03:27:22 UTC",
+    "ManifestId": "1659458336211614018"
+  },
+  {
+    "BuildDate": "17 June 2025 - 02:58:11 UTC",
+    "ManifestId": "7050735886667230571"
+  },
+  {
+    "BuildDate": "10 June 2025 - 02:58:40 UTC",
+    "ManifestId": "6443677471211267578"
+  },
+  {
+    "BuildDate": "4 June 2025 - 02:51:35 UTC",
+    "ManifestId": "5080664627536454461"
+  },
+  {
+    "BuildDate": "28 May 2025 - 03:01:17 UTC",
+    "ManifestId": "3016417837066142366"
+  },
+  {
+    "BuildDate": "20 May 2025 - 02:55:57 UTC",
+    "ManifestId": "4391839698241684482"
+  },
+  {
+    "BuildDate": "15 May 2025 - 02:49:58 UTC",
+    "ManifestId": "2723633102278705532"
+  },
+  {
+    "BuildDate": "7 May 2025 - 17:52:20 UTC",
+    "ManifestId": "3135954666694521720"
+  },
+  {
+    "BuildDate": "6 May 2025 - 03:00:16 UTC",
+    "ManifestId": "7642320520027040829"
+  },
+  {
+    "BuildDate": "29 April 2025 - 02:57:34 UTC",
+    "ManifestId": "7669000341793927604"
+  },
+  {
+    "BuildDate": "14 April 2025 - 02:58:37 UTC",
+    "ManifestId": "2641180519279006617"
+  },
+  {
+    "BuildDate": "9 April 2025 - 03:00:13 UTC",
+    "ManifestId": "8338846524221672669"
+  },
+  {
+    "BuildDate": "3 April 2025 - 02:59:32 UTC",
+    "ManifestId": "6031743046296505373"
+  },
+  {
+    "BuildDate": "25 March 2025 - 03:07:29 UTC",
+    "ManifestId": "1582756493765280660"
+  },
+  {
+    "BuildDate": "18 March 2025 - 03:13:06 UTC",
+    "ManifestId": "5097803856103801623"
+  },
+  {
+    "BuildDate": "11 March 2025 - 02:55:46 UTC",
+    "ManifestId": "6607480439355431189"
+  },
+  {
+    "BuildDate": "4 March 2025 - 04:04:25 UTC",
+    "ManifestId": "3489955068769125465"
+  },
+  {
+    "BuildDate": "27 February 2025 - 04:02:34 UTC",
+    "ManifestId": "3160357489632006647"
+  },
+  {
+    "BuildDate": "26 February 2025 - 18:36:50 UTC",
+    "ManifestId": "5919466227319473704"
+  },
+  {
+    "BuildDate": "19 February 2025 - 03:55:04 UTC",
+    "ManifestId": "1307792423933311808"
+  },
+  {
+    "BuildDate": "6 February 2025 - 03:59:28 UTC",
+    "ManifestId": "4975147505187516155"
+  },
+  {
+    "BuildDate": "4 February 2025 - 18:55:21 UTC",
+    "ManifestId": "4265884563596276308"
+  },
+  {
+    "BuildDate": "4 February 2025 - 03:53:39 UTC",
+    "ManifestId": "1377106309650123419"
+  },
+  {
+    "BuildDate": "28 January 2025 - 03:59:40 UTC",
+    "ManifestId": "3061083278700666407"
+  },
+  {
+    "BuildDate": "23 January 2025 - 03:58:50 UTC",
+    "ManifestId": "4718136326923827337"
+  },
+  {
+    "BuildDate": "15 January 2025 - 03:59:20 UTC",
+    "ManifestId": "4933790116587996222"
+  },
+  {
+    "BuildDate": "10 December 2024 - 03:58:22 UTC",
+    "ManifestId": "1648927095957784968"
+  },
+  {
+    "BuildDate": "23 November 2024 - 04:25:31 UTC",
+    "ManifestId": "1889796903623746342"
+  },
+  {
+    "BuildDate": "14 November 2024 - 03:52:38 UTC",
+    "ManifestId": "6822963217514328877"
+  },
+  {
+    "BuildDate": "29 October 2024 - 03:01:39 UTC",
+    "ManifestId": "3055994708570194061"
+  },
+  {
+    "BuildDate": "18 October 2024 - 20:53:06 UTC",
+    "ManifestId": "2403118169275361721"
+  },
+  {
+    "BuildDate": "8 October 2024 - 02:48:40 UTC",
+    "ManifestId": "5251938487853430700"
+  },
+  {
+    "BuildDate": "1 October 2024 - 02:59:54 UTC",
+    "ManifestId": "6807084120720358744"
+  },
+  {
+    "BuildDate": "24 September 2024 - 03:31:08 UTC",
+    "ManifestId": "8540041622829693467"
+  },
+  {
+    "BuildDate": "17 September 2024 - 02:51:00 UTC",
+    "ManifestId": "4327100664994006089"
+  },
+  {
+    "BuildDate": "11 September 2024 - 21:09:13 UTC",
+    "ManifestId": "1881688635234658950"
+  },
+  {
+    "BuildDate": "9 September 2024 - 17:20:51 UTC",
+    "ManifestId": "4046439875324949060"
+  },
+  {
+    "BuildDate": "5 September 2024 - 03:21:53 UTC",
+    "ManifestId": "8465732950954643512"
+  },
+  {
+    "BuildDate": "20 August 2024 - 03:07:46 UTC",
+    "ManifestId": "1664414749991987435"
+  },
+  {
+    "BuildDate": "9 August 2024 - 22:47:10 UTC",
+    "ManifestId": "7267876679868989367"
+  },
+  {
+    "BuildDate": "6 August 2024 - 03:01:00 UTC",
+    "ManifestId": "7266219387410144688"
+  },
+  {
+    "BuildDate": "30 July 2024 - 03:05:23 UTC",
+    "ManifestId": "2083545682007689500"
+  },
+  {
+    "BuildDate": "23 July 2024 - 03:01:09 UTC",
+    "ManifestId": "3479900285721261675"
+  },
+  {
+    "BuildDate": "15 July 2024 - 19:21:53 UTC",
+    "ManifestId": "8488170595437314766"
+  },
+  {
+    "BuildDate": "11 July 2024 - 18:31:59 UTC",
+    "ManifestId": "4669367512185110570"
+  },
+  {
+    "BuildDate": "9 July 2024 - 02:59:34 UTC",
+    "ManifestId": "3363075876706160090"
+  },
+  {
+    "BuildDate": "2 July 2024 - 02:59:22 UTC",
+    "ManifestId": "3373172787447430639"
+  },
+  {
+    "BuildDate": "26 June 2024 - 02:54:20 UTC",
+    "ManifestId": "5652464073904128818"
+  },
+  {
+    "BuildDate": "18 June 2024 - 03:06:14 UTC",
+    "ManifestId": "4693734114666223331"
+  },
+  {
+    "BuildDate": "12 June 2024 - 03:26:32 UTC",
+    "ManifestId": "5490125335238810347"
+  },
+  {
+    "BuildDate": "4 June 2024 - 03:02:45 UTC",
+    "ManifestId": "1137019279538594418"
+  },
+  {
+    "BuildDate": "30 May 2024 - 03:02:22 UTC",
+    "ManifestId": "7655826242207283508"
+  },
+  {
+    "BuildDate": "14 May 2024 - 02:51:59 UTC",
+    "ManifestId": "5851953791034525670"
+  },
+  {
+    "BuildDate": "7 May 2024 - 02:56:13 UTC",
+    "ManifestId": "5362011193175207496"
+  },
+  {
+    "BuildDate": "1 May 2024 - 03:00:06 UTC",
+    "ManifestId": "5435987833748758134"
+  },
+  {
+    "BuildDate": "23 April 2024 - 03:06:03 UTC",
+    "ManifestId": "26877756150516332"
+  },
+  {
+    "BuildDate": "16 April 2024 - 03:15:21 UTC",
+    "ManifestId": "8282093336561471909"
+  },
+  {
+    "BuildDate": "2 April 2024 - 03:14:03 UTC",
+    "ManifestId": "7422425414306310586"
+  },
+  {
+    "BuildDate": "26 March 2024 - 02:55:42 UTC",
+    "ManifestId": "6037351929700171145"
+  },
+  {
+    "BuildDate": "19 March 2024 - 02:55:56 UTC",
+    "ManifestId": "1458124650158979929"
+  },
+  {
+    "BuildDate": "12 March 2024 - 02:55:43 UTC",
+    "ManifestId": "5074502921936812721"
+  },
+  {
+    "BuildDate": "5 March 2024 - 03:52:40 UTC",
+    "ManifestId": "9065863366348518039"
+  },
+  {
+    "BuildDate": "29 February 2024 - 04:08:23 UTC",
+    "ManifestId": "4661643829095287654"
+  },
+  {
+    "BuildDate": "23 February 2024 - 03:54:23 UTC",
+    "ManifestId": "4136799246692151085"
+  },
+  {
+    "BuildDate": "14 February 2024 - 04:04:41 UTC",
+    "ManifestId": "6056369444322966638"
+  },
+  {
+    "BuildDate": "6 February 2024 - 04:01:55 UTC",
+    "ManifestId": "3580612710450248671"
+  },
+  {
+    "BuildDate": "22 January 2024 - 03:52:29 UTC",
+    "ManifestId": "7538549210248930609"
+  },
+  {
+    "BuildDate": "17 January 2024 - 03:53:36 UTC",
+    "ManifestId": "1615453195711060398"
+  },
+  {
+    "BuildDate": "11 January 2024 - 04:12:42 UTC",
+    "ManifestId": "308727989146846911"
+  },
+  {
+    "BuildDate": "3 January 2024 - 04:43:01 UTC",
+    "ManifestId": "4679290839791781862"
+  },
+  {
+    "BuildDate": "19 December 2023 - 21:51:09 UTC",
+    "ManifestId": "9010071090979861071"
+  },
+  {
+    "BuildDate": "12 December 2023 - 03:50:49 UTC",
+    "ManifestId": "5662739698108751330"
+  },
+  {
+    "BuildDate": "5 December 2023 - 03:53:14 UTC",
+    "ManifestId": "6938552653301008037"
+  },
+  {
+    "BuildDate": "29 November 2023 - 03:58:59 UTC",
+    "ManifestId": "7814702273218619742"
+  },
+  {
+    "BuildDate": "16 November 2023 - 04:07:46 UTC",
+    "ManifestId": "4365752376751232996"
+  },
+  {
+    "BuildDate": "8 November 2023 - 04:55:13 UTC",
+    "ManifestId": "7244465739539340913"
+  },
+  {
+    "BuildDate": "31 October 2023 - 03:38:57 UTC",
+    "ManifestId": "5010952225264392497"
+  },
+  {
+    "BuildDate": "25 October 2023 - 03:40:51 UTC",
+    "ManifestId": "6523299621521228118"
+  },
+  {
+    "BuildDate": "17 October 2023 - 02:54:01 UTC",
+    "ManifestId": "6377193315466269595"
+  },
+  {
+    "BuildDate": "11 October 2023 - 02:50:57 UTC",
+    "ManifestId": "741108841480851070"
+  },
+  {
+    "BuildDate": "3 October 2023 - 02:54:50 UTC",
+    "ManifestId": "985321264749448722"
+  },
+  {
+    "BuildDate": "25 September 2023 - 02:53:51 UTC",
+    "ManifestId": "6807363228187770433"
+  },
+  {
+    "BuildDate": "12 September 2023 - 02:54:13 UTC",
+    "ManifestId": "8029989743532624950"
+  },
+  {
+    "BuildDate": "6 September 2023 - 02:53:47 UTC",
+    "ManifestId": "1957069142347218099"
+  },
+  {
+    "BuildDate": "29 August 2023 - 02:53:33 UTC",
+    "ManifestId": "374773384974353755"
+  },
+  {
+    "BuildDate": "16 August 2023 - 02:55:17 UTC",
+    "ManifestId": "2764981199382899843"
+  },
+  {
+    "BuildDate": "11 August 2023 - 02:53:01 UTC",
+    "ManifestId": "9133461583667187446"
+  },
+  {
+    "BuildDate": "1 August 2023 - 02:54:11 UTC",
+    "ManifestId": "9217725912799522860"
+  },
+  {
+    "BuildDate": "25 July 2023 - 03:53:22 UTC",
+    "ManifestId": "4793924942413513187"
+  },
+  {
+    "BuildDate": "4 July 2023 - 02:54:43 UTC",
+    "ManifestId": "5880835316020350693"
+  },
+  {
+    "BuildDate": "21 June 2023 - 03:02:21 UTC",
+    "ManifestId": "3332492622123310277"
+  },
+  {
+    "BuildDate": "8 June 2023 - 03:00:56 UTC",
+    "ManifestId": "8537241752728172403"
+  },
+  {
+    "BuildDate": "1 June 2023 - 03:03:04 UTC",
+    "ManifestId": "2899699302988044876"
+  },
+  {
+    "BuildDate": "25 May 2023 - 02:46:32 UTC",
+    "ManifestId": "3871089161177763736"
+  },
+  {
+    "BuildDate": "24 May 2023 - 02:48:07 UTC",
+    "ManifestId": "8404983718530149913"
+  },
+  {
+    "BuildDate": "23 May 2023 - 03:10:02 UTC",
+    "ManifestId": "4740985908673535094"
+  },
+  {
+    "BuildDate": "16 May 2023 - 02:52:06 UTC",
+    "ManifestId": "1393626442295079667"
+  },
+  {
+    "BuildDate": "9 May 2023 - 03:03:49 UTC",
+    "ManifestId": "7937910774525923188"
+  },
+  {
+    "BuildDate": "4 May 2023 - 02:52:34 UTC",
+    "ManifestId": "7964146900306639517"
+  },
+  {
+    "BuildDate": "28 April 2023 - 02:56:34 UTC",
+    "ManifestId": "3179202846015471249"
+  },
+  {
+    "BuildDate": "18 April 2023 - 02:58:58 UTC",
+    "ManifestId": "6426603215211043630"
+  },
+  {
+    "BuildDate": "12 April 2023 - 03:20:33 UTC",
+    "ManifestId": "3668280474894052876"
+  },
+  {
+    "BuildDate": "5 April 2023 - 03:15:57 UTC",
+    "ManifestId": "848843038097524282"
+  },
+  {
+    "BuildDate": "29 March 2023 - 02:48:09 UTC",
+    "ManifestId": "5824157029437961211"
+  },
+  {
+    "BuildDate": "21 March 2023 - 02:50:51 UTC",
+    "ManifestId": "7490748483298966814"
+  },
+  {
+    "BuildDate": "7 March 2023 - 03:51:12 UTC",
+    "ManifestId": "7859140924515540835"
+  },
+  {
+    "BuildDate": "28 February 2023 - 03:50:41 UTC",
+    "ManifestId": "8992273859417381915"
+  },
+  {
+    "BuildDate": "22 February 2023 - 03:51:22 UTC",
+    "ManifestId": "9418775692376180"
+  },
+  {
+    "BuildDate": "15 February 2023 - 03:50:31 UTC",
+    "ManifestId": "2052477997406779909"
+  },
+  {
+    "BuildDate": "8 February 2023 - 03:50:17 UTC",
+    "ManifestId": "5765300808718942018"
+  },
+  {
+    "BuildDate": "31 January 2023 - 03:50:31 UTC",
+    "ManifestId": "6555528852274245330"
+  },
+  {
+    "BuildDate": "25 January 2023 - 03:50:19 UTC",
+    "ManifestId": "5270596667741297723"
+  },
+  {
+    "BuildDate": "4 January 2023 - 03:50:38 UTC",
+    "ManifestId": "3469313776165566745"
+  },
+  {
+    "BuildDate": "15 December 2022 - 03:52:16 UTC",
+    "ManifestId": "3370145490550225268"
+  },
+  {
+    "BuildDate": "12 December 2022 - 07:49:27 UTC",
+    "ManifestId": "1763766882994984095"
+  },
+  {
+    "BuildDate": "7 December 2022 - 03:59:38 UTC",
+    "ManifestId": "5117901179774428863"
+  },
+  {
+    "BuildDate": "29 November 2022 - 03:59:43 UTC",
+    "ManifestId": "6687345382794859242"
+  },
+  {
+    "BuildDate": "15 November 2022 - 03:50:15 UTC",
+    "ManifestId": "6876963500265329822"
+  },
+  {
+    "BuildDate": "4 November 2022 - 02:50:25 UTC",
+    "ManifestId": "8840536006495440831"
+  },
+  {
+    "BuildDate": "21 October 2022 - 03:30:30 UTC",
+    "ManifestId": "659948890231840019"
+  },
+  {
+    "BuildDate": "20 October 2022 - 01:42:47 UTC",
+    "ManifestId": "820917770793392229"
+  },
+  {
+    "BuildDate": "18 October 2022 - 01:22:59 UTC",
+    "ManifestId": "762517316174093406"
+  },
+  {
+    "BuildDate": "12 October 2022 - 19:57:16 UTC",
+    "ManifestId": "8775136119731514791"
+  },
+  {
+    "BuildDate": "12 October 2022 - 02:50:27 UTC",
+    "ManifestId": "3355317463165895317"
+  },
+  {
+    "BuildDate": "27 September 2022 - 02:50:34 UTC",
+    "ManifestId": "551787151803862015"
+  },
+  {
+    "BuildDate": "16 September 2022 - 04:03:21 UTC",
+    "ManifestId": "7157483552442540406"
+  },
+  {
+    "BuildDate": "26 August 2022 - 03:03:14 UTC",
+    "ManifestId": "8345686888801411116"
+  },
+  {
+    "BuildDate": "16 August 2022 - 02:50:38 UTC",
+    "ManifestId": "2800278753880416318"
+  },
+  {
+    "BuildDate": "8 August 2022 - 11:03:44 UTC",
+    "ManifestId": "4153466988165490530"
+  },
+  {
+    "BuildDate": "19 July 2022 - 02:50:44 UTC",
+    "ManifestId": "6169428350444980687"
+  },
+  {
+    "BuildDate": "15 July 2022 - 02:51:19 UTC",
+    "ManifestId": "7162979009930249066"
+  },
+  {
+    "BuildDate": "7 July 2022 - 02:50:26 UTC",
+    "ManifestId": "881604451007931132"
+  },
+  {
+    "BuildDate": "1 July 2022 - 02:50:38 UTC",
+    "ManifestId": "1921299718921527250"
+  },
+  {
+    "BuildDate": "23 June 2022 - 02:51:48 UTC",
+    "ManifestId": "1732080516995195175"
+  },
+  {
+    "BuildDate": "15 June 2022 - 02:51:17 UTC",
+    "ManifestId": "4566810486378348136"
+  },
+  {
+    "BuildDate": "8 June 2022 - 02:51:42 UTC",
+    "ManifestId": "9199251899543670990"
+  },
+  {
+    "BuildDate": "7 June 2022 - 17:21:22 UTC",
+    "ManifestId": "961533153813920743"
+  },
+  {
+    "BuildDate": "1 June 2022 - 14:58:22 UTC",
+    "ManifestId": "4854090034908693480"
+  },
+  {
+    "BuildDate": "1 June 2022 - 02:50:31 UTC",
+    "ManifestId": "236902306177435419"
+  },
+  {
+    "BuildDate": "27 May 2022 - 03:01:18 UTC",
+    "ManifestId": "8888693203251550795"
+  },
+  {
+    "BuildDate": "26 May 2022 - 15:05:05 UTC",
+    "ManifestId": "7338854173587998091"
+  },
+  {
+    "BuildDate": "19 May 2022 - 02:50:09 UTC",
+    "ManifestId": "6337851004861751095"
+  },
+  {
+    "BuildDate": "12 May 2022 - 02:50:19 UTC",
+    "ManifestId": "2586133705164702202"
+  },
+  {
+    "BuildDate": "28 April 2022 - 02:50:43 UTC",
+    "ManifestId": "7515621376213891010"
+  },
+  {
+    "BuildDate": "21 April 2022 - 02:50:40 UTC",
+    "ManifestId": "3357294209222359997"
+  },
+  {
+    "BuildDate": "15 April 2022 - 02:50:51 UTC",
+    "ManifestId": "5074805288827523797"
+  },
+  {
+    "BuildDate": "8 April 2022 - 02:52:23 UTC",
+    "ManifestId": "3300297416944352195"
+  },
+  {
+    "BuildDate": "30 March 2022 - 02:50:13 UTC",
+    "ManifestId": "4860694567153974568"
+  },
+  {
+    "BuildDate": "23 March 2022 - 02:55:51 UTC",
+    "ManifestId": "6498111350645449747"
+  },
+  {
+    "BuildDate": "16 March 2022 - 02:50:34 UTC",
+    "ManifestId": "461647593765554581"
+  },
+  {
+    "BuildDate": "9 March 2022 - 03:50:14 UTC",
+    "ManifestId": "3630672705004706929"
+  },
+  {
+    "BuildDate": "2 March 2022 - 03:50:56 UTC",
+    "ManifestId": "3923980740911990021"
+  },
+  {
+    "BuildDate": "25 February 2022 - 03:54:49 UTC",
+    "ManifestId": "2800208212683326113"
+  },
+  {
+    "BuildDate": "16 February 2022 - 03:51:46 UTC",
+    "ManifestId": "9037836832672645106"
+  },
+  {
+    "BuildDate": "9 February 2022 - 03:51:09 UTC",
+    "ManifestId": "9019523869596621972"
+  },
+  {
+    "BuildDate": "2 February 2022 - 03:56:06 UTC",
+    "ManifestId": "937523817675049833"
+  },
+  {
+    "BuildDate": "20 January 2022 - 04:21:33 UTC",
+    "ManifestId": "3008817658556881349"
+  },
+  {
+    "BuildDate": "17 December 2021 - 23:20:47 UTC",
+    "ManifestId": "3025717471759017702"
+  },
+  {
+    "BuildDate": "16 December 2021 - 03:55:06 UTC",
+    "ManifestId": "2249469937166260586"
+  },
+  {
+    "BuildDate": "8 December 2021 - 04:43:44 UTC",
+    "ManifestId": "8856866088214255842"
+  },
+  {
+    "BuildDate": "3 December 2021 - 03:51:24 UTC",
+    "ManifestId": "5139685477820370365"
+  },
+  {
+    "BuildDate": "29 November 2021 - 19:59:31 UTC",
+    "ManifestId": "6893027030056397631"
+  },
+  {
+    "BuildDate": "19 November 2021 - 19:04:25 UTC",
+    "ManifestId": "7097242090446385427"
+  },
+  {
+    "BuildDate": "12 November 2021 - 03:50:16 UTC",
+    "ManifestId": "579262592839297531"
+  },
+  {
+    "BuildDate": "28 October 2021 - 17:06:29 UTC",
+    "ManifestId": "6847381068872640684"
+  },
+  {
+    "BuildDate": "26 October 2021 - 02:52:12 UTC",
+    "ManifestId": "4476375403636749678"
+  },
+  {
+    "BuildDate": "13 October 2021 - 02:51:36 UTC",
+    "ManifestId": "5393617231452897078"
+  },
+  {
+    "BuildDate": "6 October 2021 - 02:51:53 UTC",
+    "ManifestId": "8551030667029251726"
+  },
+  {
+    "BuildDate": "29 September 2021 - 02:54:35 UTC",
+    "ManifestId": "5515810233259164887"
+  },
+  {
+    "BuildDate": "22 September 2021 - 07:03:12 UTC",
+    "ManifestId": "4495642363794043027"
+  },
+  {
+    "BuildDate": "15 September 2021 - 02:51:06 UTC",
+    "ManifestId": "9096888329221432028"
+  },
+  {
+    "BuildDate": "8 September 2021 - 02:56:31 UTC",
+    "ManifestId": "4927191614003655731"
+  },
+  {
+    "BuildDate": "1 September 2021 - 02:50:50 UTC",
+    "ManifestId": "2282418548878685483"
+  },
+  {
+    "BuildDate": "25 August 2021 - 02:50:15 UTC",
+    "ManifestId": "7611535694620830622"
+  },
+  {
+    "BuildDate": "19 August 2021 - 02:49:59 UTC",
+    "ManifestId": "3734638438632437496"
+  },
+  {
+    "BuildDate": "12 August 2021 - 03:05:09 UTC",
+    "ManifestId": "3201695645344476330"
+  },
+  {
+    "BuildDate": "11 August 2021 - 02:59:15 UTC",
+    "ManifestId": "7490578678027670178"
+  },
+  {
+    "BuildDate": "6 August 2021 - 06:02:59 UTC",
+    "ManifestId": "4900267945326108686"
+  },
+  {
+    "BuildDate": "28 July 2021 - 02:51:35 UTC",
+    "ManifestId": "6656234225007984301"
+  },
+  {
+    "BuildDate": "21 July 2021 - 03:05:04 UTC",
+    "ManifestId": "749872836561791002"
+  },
+  {
+    "BuildDate": "14 July 2021 - 02:49:55 UTC",
+    "ManifestId": "5757781658886069870"
+  },
+  {
+    "BuildDate": "9 July 2021 - 02:51:36 UTC",
+    "ManifestId": "7390196230889670083"
+  },
+  {
+    "BuildDate": "1 July 2021 - 02:49:59 UTC",
+    "ManifestId": "6815711303786259837"
+  },
+  {
+    "BuildDate": "25 June 2021 - 02:49:59 UTC",
+    "ManifestId": "2357363549411699610"
+  },
+  {
+    "BuildDate": "15 June 2021 - 02:50:02 UTC",
+    "ManifestId": "3779133792993641656"
+  },
+  {
+    "BuildDate": "8 June 2021 - 02:49:57 UTC",
+    "ManifestId": "6401229084114930863"
+  },
+  {
+    "BuildDate": "2 June 2021 - 02:50:56 UTC",
+    "ManifestId": "1904818789020381487"
+  },
+  {
+    "BuildDate": "24 May 2021 - 02:50:09 UTC",
+    "ManifestId": "1476067022411206994"
+  },
+  {
+    "BuildDate": "13 May 2021 - 02:49:57 UTC",
+    "ManifestId": "4565445889388980968"
+  },
+  {
+    "BuildDate": "7 May 2021 - 17:50:09 UTC",
+    "ManifestId": "7766723532115020403"
+  },
+  {
+    "BuildDate": "4 May 2021 - 02:50:19 UTC",
+    "ManifestId": "5245732397155375832"
+  },
+  {
+    "BuildDate": "22 April 2021 - 02:49:53 UTC",
+    "ManifestId": "8366061368821545929"
+  },
+  {
+    "BuildDate": "15 April 2021 - 02:51:29 UTC",
+    "ManifestId": "3376732136308148338"
+  },
+  {
+    "BuildDate": "9 April 2021 - 17:50:35 UTC",
+    "ManifestId": "2795471082075780015"
+  },
+  {
+    "BuildDate": "1 April 2021 - 02:50:12 UTC",
+    "ManifestId": "8052169807338694588"
+  },
+  {
+    "BuildDate": "25 March 2021 - 02:50:09 UTC",
+    "ManifestId": "6587823609368733405"
+  },
+  {
+    "BuildDate": "12 March 2021 - 03:49:58 UTC",
+    "ManifestId": "8575034338563056045"
+  },
+  {
+    "BuildDate": "4 March 2021 - 04:33:43 UTC",
+    "ManifestId": "1972508073464457969"
+  },
+  {
+    "BuildDate": "24 February 2021 - 04:06:36 UTC",
+    "ManifestId": "1668304353098978352"
+  },
+  {
+    "BuildDate": "19 February 2021 - 04:16:52 UTC",
+    "ManifestId": "5568376881932759542"
+  },
+  {
+    "BuildDate": "11 February 2021 - 04:05:37 UTC",
+    "ManifestId": "2214929176151797710"
+  },
+  {
+    "BuildDate": "5 February 2021 - 13:33:03 UTC",
+    "ManifestId": "4214176151769797014"
+  },
+  {
+    "BuildDate": "28 January 2021 - 04:28:46 UTC",
+    "ManifestId": "8936309613064529436"
+  },
+  {
+    "BuildDate": "15 January 2021 - 04:04:56 UTC",
+    "ManifestId": "1345011155050689379"
+  },
+  {
+    "BuildDate": "18 December 2020 - 23:34:48 UTC",
+    "ManifestId": "4784008965058944912"
+  },
+  {
+    "BuildDate": "18 December 2020 - 20:04:40 UTC",
+    "ManifestId": "3856132724852001771"
+  },
+  {
+    "BuildDate": "15 December 2020 - 04:04:42 UTC",
+    "ManifestId": "2515998689772435328"
+  },
+  {
+    "BuildDate": "25 November 2020 - 18:29:28 UTC",
+    "ManifestId": "5094118593291630221"
+  },
+  {
+    "BuildDate": "24 November 2020 - 04:04:43 UTC",
+    "ManifestId": "5583908353776384549"
+  },
+  {
+    "BuildDate": "19 November 2020 - 23:17:42 UTC",
+    "ManifestId": "963304308565975469"
+  },
+  {
+    "BuildDate": "17 November 2020 - 03:57:26 UTC",
+    "ManifestId": "8613363023330547829"
+  },
+  {
+    "BuildDate": "10 November 2020 - 04:04:46 UTC",
+    "ManifestId": "976934657853877610"
+  },
+  {
+    "BuildDate": "4 November 2020 - 04:04:52 UTC",
+    "ManifestId": "4374408338230185042"
+  },
+  {
+    "BuildDate": "27 October 2020 - 03:06:03 UTC",
+    "ManifestId": "513509119891045939"
+  },
+  {
+    "BuildDate": "20 October 2020 - 03:02:44 UTC",
+    "ManifestId": "1651238414443650509"
+  },
+  {
+    "BuildDate": "12 October 2020 - 03:02:41 UTC",
+    "ManifestId": "2575087238759976025"
+  },
+  {
+    "BuildDate": "8 October 2020 - 03:02:49 UTC",
+    "ManifestId": "1830464523229227740"
+  },
+  {
+    "BuildDate": "29 September 2020 - 09:03:57 UTC",
+    "ManifestId": "2731970225462962921"
+  },
+  {
+    "BuildDate": "29 September 2020 - 03:02:41 UTC",
+    "ManifestId": "7570658998816372084"
+  },
+  {
+    "BuildDate": "22 September 2020 - 03:02:53 UTC",
+    "ManifestId": "2466414225875682163"
+  },
+  {
+    "BuildDate": "15 September 2020 - 03:02:54 UTC",
+    "ManifestId": "7098008177415642396"
+  },
+  {
+    "BuildDate": "9 September 2020 - 03:00:40 UTC",
+    "ManifestId": "553783396802056954"
+  },
+  {
+    "BuildDate": "2 September 2020 - 03:41:25 UTC",
+    "ManifestId": "3919593298565766086"
+  },
+  {
+    "BuildDate": "1 September 2020 - 03:13:47 UTC",
+    "ManifestId": "1918475150128917362"
+  },
+  {
+    "BuildDate": "25 August 2020 - 03:00:43 UTC",
+    "ManifestId": "8745551450717882149"
+  },
+  {
+    "BuildDate": "10 August 2020 - 02:57:31 UTC",
+    "ManifestId": "7806768423893934427"
+  },
+  {
+    "BuildDate": "4 August 2020 - 04:00:43 UTC",
+    "ManifestId": "1109057644854052159"
+  },
+  {
+    "BuildDate": "28 July 2020 - 03:00:49 UTC",
+    "ManifestId": "37465864140382273"
+  },
+  {
+    "BuildDate": "22 July 2020 - 03:00:56 UTC",
+    "ManifestId": "6096171698536201882"
+  },
+  {
+    "BuildDate": "17 July 2020 - 03:00:52 UTC",
+    "ManifestId": "824980809844697935"
+  },
+  {
+    "BuildDate": "9 July 2020 - 03:00:49 UTC",
+    "ManifestId": "5137844409455432790"
+  },
+  {
+    "BuildDate": "1 July 2020 - 03:10:54 UTC",
+    "ManifestId": "819333407460269348"
+  },
+  {
+    "BuildDate": "26 June 2020 - 03:00:36 UTC",
+    "ManifestId": "2707793457083179066"
+  },
+  {
+    "BuildDate": "16 June 2020 - 03:11:36 UTC",
+    "ManifestId": "7747515311053960730"
+  },
+  {
+    "BuildDate": "9 June 2020 - 07:58:29 UTC",
+    "ManifestId": "7438654684604191232"
+  },
+  {
+    "BuildDate": "9 June 2020 - 03:16:08 UTC",
+    "ManifestId": "1545703745448283545"
+  },
+  {
+    "BuildDate": "27 May 2020 - 06:02:14 UTC",
+    "ManifestId": "5708327461703404868"
+  },
+  {
+    "BuildDate": "19 May 2020 - 03:00:42 UTC",
+    "ManifestId": "971386902671377675"
+  },
+  {
+    "BuildDate": "13 May 2020 - 03:01:18 UTC",
+    "ManifestId": "8502897814266610891"
+  },
+  {
+    "BuildDate": "4 May 2020 - 03:10:23 UTC",
+    "ManifestId": "8711383531925002297"
+  },
+  {
+    "BuildDate": "30 April 2020 - 03:03:10 UTC",
+    "ManifestId": "6856763107021842453"
+  },
+  {
+    "BuildDate": "20 April 2020 - 03:32:18 UTC",
+    "ManifestId": "9119006898280485087"
+  },
+  {
+    "BuildDate": "8 April 2020 - 02:56:55 UTC",
+    "ManifestId": "3706709507199582170"
+  },
+  {
+    "BuildDate": "2 April 2020 - 02:51:01 UTC",
+    "ManifestId": "3669417317563627333"
+  },
+  {
+    "BuildDate": "27 March 2020 - 02:58:55 UTC",
+    "ManifestId": "2539899194395389618"
+  },
+  {
+    "BuildDate": "10 March 2020 - 05:08:39 UTC",
+    "ManifestId": "4766551521966830741"
+  },
+  {
+    "BuildDate": "4 March 2020 - 19:00:58 UTC",
+    "ManifestId": "1385844251939419607"
+  },
+  {
+    "BuildDate": "6 February 2020 - 15:06:28 UTC",
+    "ManifestId": "3043665932792163512"
+  },
+  {
+    "BuildDate": "3 February 2020 - 15:02:40 UTC",
+    "ManifestId": "385148847021849890"
+  },
+  {
+    "BuildDate": "27 January 2020 - 17:25:16 UTC",
+    "ManifestId": "7905064361203347857"
+  },
+  {
+    "BuildDate": "21 January 2020 - 18:58:37 UTC",
+    "ManifestId": "2113156792813307547"
+  },
+  {
+    "BuildDate": "16 January 2020 - 18:52:14 UTC",
+    "ManifestId": "6354528156106512379"
+  },
+  {
+    "BuildDate": "19 December 2019 - 16:30:25 UTC",
+    "ManifestId": "5948698735243937255"
+  },
+  {
+    "BuildDate": "13 December 2019 - 02:31:58 UTC",
+    "ManifestId": "343815054766036484"
+  },
+  {
+    "BuildDate": "6 December 2019 - 18:22:24 UTC",
+    "ManifestId": "8322364491392889253"
+  },
+  {
+    "BuildDate": "25 November 2019 - 19:13:27 UTC",
+    "ManifestId": "3758688414374192473"
+  },
+  {
+    "BuildDate": "21 November 2019 - 15:08:33 UTC",
+    "ManifestId": "7177272088743827206"
+  },
+  {
+    "BuildDate": "12 November 2019 - 15:10:55 UTC",
+    "ManifestId": "3952930323819311643"
+  },
+  {
+    "BuildDate": "8 November 2019 - 15:57:32 UTC",
+    "ManifestId": "5315927945872155777"
+  },
+  {
+    "BuildDate": "7 November 2019 - 15:14:18 UTC",
+    "ManifestId": "1920649049668801468"
+  },
+  {
+    "BuildDate": "30 October 2019 - 22:45:04 UTC",
+    "ManifestId": "3113419806750365889"
+  },
+  {
+    "BuildDate": "29 October 2019 - 14:09:11 UTC",
+    "ManifestId": "5120486837419374208"
+  },
+  {
+    "BuildDate": "22 October 2019 - 14:14:18 UTC",
+    "ManifestId": "1443786197990327171"
+  },
+  {
+    "BuildDate": "16 October 2019 - 14:39:10 UTC",
+    "ManifestId": "5355413196059622437"
+  },
+  {
+    "BuildDate": "15 October 2019 - 17:15:10 UTC",
+    "ManifestId": "7347948835922195841"
+  },
+  {
+    "BuildDate": "15 October 2019 - 14:09:44 UTC",
+    "ManifestId": "6759196584658214391"
+  },
+  {
+    "BuildDate": "11 October 2019 - 14:08:50 UTC",
+    "ManifestId": "7111541706552293402"
+  },
+  {
+    "BuildDate": "10 October 2019 - 18:00:53 UTC",
+    "ManifestId": "7477009420532447045"
+  },
+  {
+    "BuildDate": "2 October 2019 - 14:21:06 UTC",
+    "ManifestId": "410777959479966924"
+  },
+  {
+    "BuildDate": "24 September 2019 - 16:24:08 UTC",
+    "ManifestId": "4791756611039694787"
+  },
+  {
+    "BuildDate": "17 September 2019 - 14:26:51 UTC",
+    "ManifestId": "8343874037118615738"
+  },
+  {
+    "BuildDate": "10 September 2019 - 14:23:19 UTC",
+    "ManifestId": "3817258843939969587"
+  },
+  {
+    "BuildDate": "6 September 2019 - 14:10:55 UTC",
+    "ManifestId": "3740416007224945875"
+  },
+  {
+    "BuildDate": "5 September 2019 - 17:54:23 UTC",
+    "ManifestId": "1720127094789649875"
+  },
+  {
+    "BuildDate": "27 August 2019 - 14:02:14 UTC",
+    "ManifestId": "8971929951783317494"
+  },
+  {
+    "BuildDate": "20 August 2019 - 14:04:18 UTC",
+    "ManifestId": "2886220549945716733"
+  },
+  {
+    "BuildDate": "13 August 2019 - 17:43:29 UTC",
+    "ManifestId": "1372795760834778428"
+  },
+  {
+    "BuildDate": "6 August 2019 - 17:50:47 UTC",
+    "ManifestId": "5639332342785897485"
+  },
+  {
+    "BuildDate": "1 August 2019 - 18:10:40 UTC",
+    "ManifestId": "7529139180918012566"
+  },
+  {
+    "BuildDate": "30 July 2019 - 13:59:42 UTC",
+    "ManifestId": "4043754249033784000"
+  },
+  {
+    "BuildDate": "23 July 2019 - 18:53:08 UTC",
+    "ManifestId": "4693569285935572384"
+  },
+  {
+    "BuildDate": "23 July 2019 - 13:56:01 UTC",
+    "ManifestId": "5915887700806228164"
+  },
+  {
+    "BuildDate": "18 July 2019 - 17:59:49 UTC",
+    "ManifestId": "7658323871466054680"
+  },
+  {
+    "BuildDate": "9 July 2019 - 14:00:15 UTC",
+    "ManifestId": "2965285279018478837"
+  },
+  {
+    "BuildDate": "2 July 2019 - 17:01:39 UTC",
+    "ManifestId": "9040519409788641767"
+  },
+  {
+    "BuildDate": "28 June 2019 - 13:58:34 UTC",
+    "ManifestId": "7996086750005581273"
+  },
+  {
+    "BuildDate": "27 June 2019 - 14:02:36 UTC",
+    "ManifestId": "35938996036399002"
+  },
+  {
+    "BuildDate": "11 June 2019 - 14:05:32 UTC",
+    "ManifestId": "1947085331244888856"
+  },
+  {
+    "BuildDate": "6 June 2019 - 14:02:12 UTC",
+    "ManifestId": "8365380216693009916"
+  },
+  {
+    "BuildDate": "5 June 2019 - 00:32:06 UTC",
+    "ManifestId": "5317899065588351359"
+  },
+  {
+    "BuildDate": "2 May 2019 - 21:29:55 UTC",
+    "ManifestId": "6305737476812342641"
+  },
+  {
+    "BuildDate": "30 April 2019 - 21:58:27 UTC",
+    "ManifestId": "859918154791893432"
+  },
+  {
+    "BuildDate": "25 April 2019 - 23:23:01 UTC",
+    "ManifestId": "6185049689623293718"
+  },
+  {
+    "BuildDate": "24 April 2019 - 15:07:27 UTC",
+    "ManifestId": "9085878949463109094"
+  },
+  {
+    "BuildDate": "23 April 2019 - 15:25:47 UTC",
+    "ManifestId": "619033774873095936"
+  },
+  {
+    "BuildDate": "19 March 2019 - 18:33:35 UTC",
+    "ManifestId": "504190851593979573"
+  },
+  {
+    "BuildDate": "16 March 2019 - 00:18:59 UTC",
+    "ManifestId": "709237215407709634"
+  },
+  {
+    "BuildDate": "14 March 2019 - 23:23:50 UTC",
+    "ManifestId": "374730713245621885"
+  },
+  {
+    "BuildDate": "14 February 2019 - 22:55:35 UTC",
+    "ManifestId": "7771374610905981472"
+  },
+  {
+    "BuildDate": "7 February 2019 - 18:24:01 UTC",
+    "ManifestId": "2026425126113952573"
+  },
+  {
+    "BuildDate": "29 January 2019 - 20:05:38 UTC",
+    "ManifestId": "2756916550375388368"
+  },
+  {
+    "BuildDate": "25 January 2019 - 16:47:19 UTC",
+    "ManifestId": "4470782925300260923"
+  },
+  {
+    "BuildDate": "18 January 2019 - 19:43:25 UTC",
+    "ManifestId": "7700717833951446611"
+  },
+  {
+    "BuildDate": "20 December 2018 - 21:03:57 UTC",
+    "ManifestId": "7935806666775951302"
+  },
+  {
+    "BuildDate": "19 December 2018 - 21:04:44 UTC",
+    "ManifestId": "7089892903580845400"
+  },
+  {
+    "BuildDate": "14 December 2018 - 19:12:52 UTC",
+    "ManifestId": "1421943146240504109"
+  },
+  {
+    "BuildDate": "6 December 2018 - 21:26:17 UTC",
+    "ManifestId": "4492080661376668040"
+  },
+  {
+    "BuildDate": "5 December 2018 - 21:34:52 UTC",
+    "ManifestId": "6628359842898080380"
+  },
+  {
+    "BuildDate": "21 November 2018 - 18:28:53 UTC",
+    "ManifestId": "571906163852710326"
+  },
+  {
+    "BuildDate": "17 November 2018 - 00:31:17 UTC",
+    "ManifestId": "8188591807556222315"
+  },
+  {
+    "BuildDate": "15 November 2018 - 20:00:52 UTC",
+    "ManifestId": "2538457149791015466"
+  },
+  {
+    "BuildDate": "8 November 2018 - 19:42:18 UTC",
+    "ManifestId": "6237055234290468333"
+  },
+  {
+    "BuildDate": "5 November 2018 - 23:42:06 UTC",
+    "ManifestId": "340101847129293281"
+  },
+  {
+    "BuildDate": "25 October 2018 - 22:07:23 UTC",
+    "ManifestId": "1804986234319208248"
+  },
+  {
+    "BuildDate": "12 October 2018 - 21:50:41 UTC",
+    "ManifestId": "6943606948982362268"
+  },
+  {
+    "BuildDate": "11 October 2018 - 23:46:07 UTC",
+    "ManifestId": "8254847920944208371"
+  },
+  {
+    "BuildDate": "29 September 2018 - 21:19:48 UTC",
+    "ManifestId": "8472574316878862735"
+  },
+  {
+    "BuildDate": "29 September 2018 - 02:31:03 UTC",
+    "ManifestId": "7148576085562359333"
+  },
+  {
+    "BuildDate": "29 September 2018 - 00:17:32 UTC",
+    "ManifestId": "678246311108928276"
+  },
+  {
+    "BuildDate": "27 September 2018 - 21:32:54 UTC",
+    "ManifestId": "5112800850661766506"
+  },
+  {
+    "BuildDate": "14 September 2018 - 18:44:25 UTC",
+    "ManifestId": "926897397772805009"
+  },
+  {
+    "BuildDate": "7 September 2018 - 21:35:54 UTC",
+    "ManifestId": "7763898423339170417"
+  },
+  {
+    "BuildDate": "30 August 2018 - 21:05:57 UTC",
+    "ManifestId": "8292530094402723359"
+  },
+  {
+    "BuildDate": "30 August 2018 - 20:23:22 UTC",
+    "ManifestId": "8708810014777186446"
+  },
+  {
+    "BuildDate": "28 August 2018 - 16:00:26 UTC",
+    "ManifestId": "7679798170668024064"
+  },
+  {
+    "BuildDate": "10 August 2018 - 22:16:20 UTC",
+    "ManifestId": "2623162413694457681"
+  },
+  {
+    "BuildDate": "9 August 2018 - 21:52:57 UTC",
+    "ManifestId": "1977224272263690053"
+  },
+  {
+    "BuildDate": "3 August 2018 - 22:12:46 UTC",
+    "ManifestId": "7606648147332447514"
+  },
+  {
+    "BuildDate": "31 July 2018 - 22:35:15 UTC",
+    "ManifestId": "7711594188166789780"
+  },
+  {
+    "BuildDate": "27 July 2018 - 23:32:16 UTC",
+    "ManifestId": "6815323762502625569"
+  },
+  {
+    "BuildDate": "26 July 2018 - 22:13:12 UTC",
+    "ManifestId": "2798276812346765733"
+  },
+  {
+    "BuildDate": "20 July 2018 - 20:10:36 UTC",
+    "ManifestId": "9192535612148196234"
+  },
+  {
+    "BuildDate": "18 July 2018 - 23:36:19 UTC",
+    "ManifestId": "3508314630122133762"
+  },
+  {
+    "BuildDate": "17 July 2018 - 17:57:37 UTC",
+    "ManifestId": "5685623469708947678"
+  },
+  {
+    "BuildDate": "13 July 2018 - 17:30:36 UTC",
+    "ManifestId": "7215521011309491864"
+  },
+  {
+    "BuildDate": "22 June 2018 - 00:34:04 UTC",
+    "ManifestId": "8810573774841826682"
+  },
+  {
+    "BuildDate": "21 June 2018 - 00:30:05 UTC",
+    "ManifestId": "6551901606299236741"
+  },
+  {
+    "BuildDate": "8 June 2018 - 21:22:33 UTC",
+    "ManifestId": "1180669471052431665"
+  },
+  {
+    "BuildDate": "7 June 2018 - 23:55:49 UTC",
+    "ManifestId": "5191091334350316840"
+  },
+  {
+    "BuildDate": "6 June 2018 - 18:52:43 UTC",
+    "ManifestId": "406907973942562536"
+  },
+  {
+    "BuildDate": "30 May 2018 - 00:27:44 UTC",
+    "ManifestId": "942313249613397668"
+  },
+  {
+    "BuildDate": "26 May 2018 - 01:00:13 UTC",
+    "ManifestId": "4060364212938800220"
+  },
+  {
+    "BuildDate": "16 May 2018 - 19:37:57 UTC",
+    "ManifestId": "5100465187399882023"
+  },
+  {
+    "BuildDate": "15 May 2018 - 18:07:52 UTC",
+    "ManifestId": "276973053162757443"
+  },
+  {
+    "BuildDate": "11 May 2018 - 18:12:06 UTC",
+    "ManifestId": "3540176249697123058"
+  },
+  {
+    "BuildDate": "9 May 2018 - 19:37:59 UTC",
+    "ManifestId": "8220680436138526837"
+  },
+  {
+    "BuildDate": "4 May 2018 - 20:50:17 UTC",
+    "ManifestId": "181945085197611952"
+  },
+  {
+    "BuildDate": "1 May 2018 - 21:11:57 UTC",
+    "ManifestId": "1238523315800122184"
+  },
+  {
+    "BuildDate": "29 April 2018 - 17:28:39 UTC",
+    "ManifestId": "8271519225986407483"
+  },
+  {
+    "BuildDate": "27 April 2018 - 18:51:13 UTC",
+    "ManifestId": "2313442255500281401"
+  },
+  {
+    "BuildDate": "13 April 2018 - 22:58:42 UTC",
+    "ManifestId": "6016813016749077978"
+  },
+  {
+    "BuildDate": "12 April 2018 - 18:08:52 UTC",
+    "ManifestId": "5073294050098184819"
+  },
+  {
+    "BuildDate": "5 April 2018 - 19:22:43 UTC",
+    "ManifestId": "8442049065322269756"
+  },
+  {
+    "BuildDate": "20 March 2018 - 19:43:25 UTC",
+    "ManifestId": "8770150353765851943"
+  },
+  {
+    "BuildDate": "16 March 2018 - 20:35:40 UTC",
+    "ManifestId": "1820757600679449497"
+  },
+  {
+    "BuildDate": "15 March 2018 - 20:55:21 UTC",
+    "ManifestId": "4220356419979868090"
+  },
+  {
+    "BuildDate": "5 March 2018 - 19:39:58 UTC",
+    "ManifestId": "4052215436610137454"
+  },
+  {
+    "BuildDate": "3 March 2018 - 17:00:42 UTC",
+    "ManifestId": "1118596612051042182"
+  },
+  {
+    "BuildDate": "1 March 2018 - 22:20:27 UTC",
+    "ManifestId": "4037135149930156318"
+  },
+  {
+    "BuildDate": "1 March 2018 - 20:14:27 UTC",
+    "ManifestId": "3216161664209849606"
+  },
+  {
+    "BuildDate": "21 February 2018 - 23:13:28 UTC",
+    "ManifestId": "4420801733989897445"
+  },
+  {
+    "BuildDate": "16 February 2018 - 22:16:39 UTC",
+    "ManifestId": "8142087113497352209"
+  },
+  {
+    "BuildDate": "15 February 2018 - 18:48:13 UTC",
+    "ManifestId": "5848972363929365350"
+  },
+  {
+    "BuildDate": "2 February 2018 - 20:35:48 UTC",
+    "ManifestId": "7236551857882554554"
+  },
+  {
+    "BuildDate": "1 February 2018 - 20:04:59 UTC",
+    "ManifestId": "6013322478435763046"
+  },
+  {
+    "BuildDate": "18 January 2018 - 01:17:10 UTC",
+    "ManifestId": "4484636294404304535"
+  },
+  {
+    "BuildDate": "12 January 2018 - 22:13:25 UTC",
+    "ManifestId": "7805431100826792241"
+  },
+  {
+    "BuildDate": "20 December 2017 - 21:50:35 UTC",
+    "ManifestId": "8085942183583969702"
+  },
+  {
+    "BuildDate": "15 December 2017 - 01:29:10 UTC",
+    "ManifestId": "5289494715554966483"
+  },
+  {
+    "BuildDate": "30 November 2017 - 23:39:18 UTC",
+    "ManifestId": "423813208838963499"
+  },
+  {
+    "BuildDate": "21 November 2017 - 00:44:33 UTC",
+    "ManifestId": "6274982063416276948"
+  },
+  {
+    "BuildDate": "18 November 2017 - 17:11:39 UTC",
+    "ManifestId": "6258316584260598560"
+  },
+  {
+    "BuildDate": "10 November 2017 - 00:49:07 UTC",
+    "ManifestId": "3186840471977606292"
+  },
+  {
+    "BuildDate": "3 November 2017 - 22:29:04 UTC",
+    "ManifestId": "4239320714627442323"
+  },
+  {
+    "BuildDate": "31 October 2017 - 21:37:38 UTC",
+    "ManifestId": "3171274018253403050"
+  },
+  {
+    "BuildDate": "28 October 2017 - 01:35:02 UTC",
+    "ManifestId": "398252297428013300"
+  },
+  {
+    "BuildDate": "27 October 2017 - 20:21:58 UTC",
+    "ManifestId": "1443494703610945087"
+  },
+  {
+    "BuildDate": "19 October 2017 - 20:15:04 UTC",
+    "ManifestId": "1397517903675483731"
+  },
+  {
+    "BuildDate": "13 October 2017 - 22:45:38 UTC",
+    "ManifestId": "9044764189335465748"
+  },
+  {
+    "BuildDate": "5 October 2017 - 22:48:34 UTC",
+    "ManifestId": "508117852143706917"
+  },
+  {
+    "BuildDate": "3 October 2017 - 22:26:59 UTC",
+    "ManifestId": "5097373200380607830"
+  },
+  {
+    "BuildDate": "2 October 2017 - 21:25:30 UTC",
+    "ManifestId": "8267987913704360820"
+  },
+  {
+    "BuildDate": "2 October 2017 - 18:15:46 UTC",
+    "ManifestId": "7189802214776500735"
+  },
+  {
+    "BuildDate": "15 September 2017 - 00:01:47 UTC",
+    "ManifestId": "909705437417763467"
+  },
+  {
+    "BuildDate": "11 September 2017 - 18:46:16 UTC",
+    "ManifestId": "7285995850302779742"
+  },
+  {
+    "BuildDate": "2 September 2017 - 00:25:13 UTC",
+    "ManifestId": "3899853783182366588"
+  },
+  {
+    "BuildDate": "1 September 2017 - 01:07:05 UTC",
+    "ManifestId": "3459941088193637200"
+  },
+  {
+    "BuildDate": "22 August 2017 - 22:54:30 UTC",
+    "ManifestId": "8767618684281036379"
+  },
+  {
+    "BuildDate": "18 August 2017 - 01:26:42 UTC",
+    "ManifestId": "106437243638548470"
+  },
+  {
+    "BuildDate": "14 August 2017 - 22:16:49 UTC",
+    "ManifestId": "878274117621657266"
+  },
+  {
+    "BuildDate": "7 August 2017 - 22:40:33 UTC",
+    "ManifestId": "5457546806278092971"
+  },
+  {
+    "BuildDate": "4 August 2017 - 20:51:05 UTC",
+    "ManifestId": "6858761309844944856"
+  },
+  {
+    "BuildDate": "4 August 2017 - 00:54:25 UTC",
+    "ManifestId": "6065395139861851248"
+  },
+  {
+    "BuildDate": "28 July 2017 - 01:14:51 UTC",
+    "ManifestId": "1167997133776571684"
+  },
+  {
+    "BuildDate": "22 July 2017 - 00:45:56 UTC",
+    "ManifestId": "4925410960753961067"
+  },
+  {
+    "BuildDate": "21 July 2017 - 02:03:07 UTC",
+    "ManifestId": "5887722486724265435"
+  },
+  {
+    "BuildDate": "12 July 2017 - 23:43:34 UTC",
+    "ManifestId": "2932388464690083659"
+  },
+  {
+    "BuildDate": "12 July 2017 - 01:20:17 UTC",
+    "ManifestId": "4776057137356809898"
+  },
+  {
+    "BuildDate": "12 July 2017 - 01:15:07 UTC",
+    "ManifestId": "8059404486147353055"
+  },
+  {
+    "BuildDate": "11 July 2017 - 00:44:03 UTC",
+    "ManifestId": "1589897961036122544"
+  },
+  {
+    "BuildDate": "26 June 2017 - 22:41:58 UTC",
+    "ManifestId": "7707708171552738217"
+  },
+  {
+    "BuildDate": "25 June 2017 - 05:07:32 UTC",
+    "ManifestId": "2109968245044975233"
+  },
+  {
+    "BuildDate": "23 June 2017 - 17:23:52 UTC",
+    "ManifestId": "1556551835360591493"
+  },
+  {
+    "BuildDate": "13 June 2017 - 22:34:57 UTC",
+    "ManifestId": "2221582477109258609"
+  },
+  {
+    "BuildDate": "8 June 2017 - 23:38:26 UTC",
+    "ManifestId": "7086910194525152136"
+  },
+  {
+    "BuildDate": "8 June 2017 - 21:14:56 UTC",
+    "ManifestId": "7316990286433797333"
+  },
+  {
+    "BuildDate": "23 May 2017 - 19:12:22 UTC",
+    "ManifestId": "3113799905038620046"
+  },
+  {
+    "BuildDate": "21 May 2017 - 02:31:05 UTC",
+    "ManifestId": "111528910291636430"
+  },
+  {
+    "BuildDate": "20 May 2017 - 01:30:19 UTC",
+    "ManifestId": "1938376462467514898"
+  },
+  {
+    "BuildDate": "20 May 2017 - 00:29:28 UTC",
+    "ManifestId": "2527895551030130502"
+  },
+  {
+    "BuildDate": "9 May 2017 - 19:09:30 UTC",
+    "ManifestId": "7775614989016621550"
+  },
+  {
+    "BuildDate": "8 May 2017 - 22:53:45 UTC",
+    "ManifestId": "7563719390569238903"
+  },
+  {
+    "BuildDate": "6 May 2017 - 00:42:09 UTC",
+    "ManifestId": "4447259622368935190"
+  },
+  {
+    "BuildDate": "5 May 2017 - 00:49:38 UTC",
+    "ManifestId": "6617834564374838200"
+  },
+  {
+    "BuildDate": "29 April 2017 - 00:25:43 UTC",
+    "ManifestId": "6411602155504538080"
+  },
+  {
+    "BuildDate": "28 April 2017 - 01:59:53 UTC",
+    "ManifestId": "2724903402798746611"
+  },
+  {
+    "BuildDate": "20 April 2017 - 22:49:30 UTC",
+    "ManifestId": "1708612398542181927"
+  },
+  {
+    "BuildDate": "14 April 2017 - 23:03:37 UTC",
+    "ManifestId": "6660160640342553930"
+  },
+  {
+    "BuildDate": "12 April 2017 - 21:49:04 UTC",
+    "ManifestId": "4374944403903181132"
+  },
+  {
+    "BuildDate": "7 April 2017 - 21:06:02 UTC",
+    "ManifestId": "7036253055790919140"
+  },
+  {
+    "BuildDate": "31 March 2017 - 00:56:34 UTC",
+    "ManifestId": "6638434957706912439"
+  },
+  {
+    "BuildDate": "29 March 2017 - 02:00:33 UTC",
+    "ManifestId": "557226448350250124"
+  },
+  {
+    "BuildDate": "28 March 2017 - 23:58:30 UTC",
+    "ManifestId": "7797052052086516007"
+  },
+  {
+    "BuildDate": "25 March 2017 - 00:00:09 UTC",
+    "ManifestId": "429961858648164484"
+  },
+  {
+    "BuildDate": "24 March 2017 - 00:50:23 UTC",
+    "ManifestId": "1655320907991352027"
+  },
+  {
+    "BuildDate": "23 March 2017 - 20:27:38 UTC",
+    "ManifestId": "157323939332896781"
+  },
+  {
+    "BuildDate": "23 March 2017 - 03:01:13 UTC",
+    "ManifestId": "4635637071237364407"
+  },
+  {
+    "BuildDate": "17 March 2017 - 19:39:02 UTC",
+    "ManifestId": "1867696127010072960"
+  },
+  {
+    "BuildDate": "13 March 2017 - 23:52:18 UTC",
+    "ManifestId": "7031178245801109076"
+  },
+  {
+    "BuildDate": "13 March 2017 - 19:47:14 UTC",
+    "ManifestId": "1917087114031565919"
+  },
+  {
+    "BuildDate": "10 March 2017 - 01:31:01 UTC",
+    "ManifestId": "3013939933633696253"
+  },
+  {
+    "BuildDate": "9 March 2017 - 02:36:59 UTC",
+    "ManifestId": "512603081605663477"
+  },
+  {
+    "BuildDate": "1 March 2017 - 21:37:31 UTC",
+    "ManifestId": "6135625719507137531"
+  },
+  {
+    "BuildDate": "24 February 2017 - 22:15:01 UTC",
+    "ManifestId": "1736465827698404753"
+  },
+  {
+    "BuildDate": "23 February 2017 - 23:40:18 UTC",
+    "ManifestId": "6859627191769621156"
+  },
+  {
+    "BuildDate": "22 February 2017 - 19:52:07 UTC",
+    "ManifestId": "2859847576718116651"
+  },
+  {
+    "BuildDate": "14 February 2017 - 02:05:12 UTC",
+    "ManifestId": "7452447116407047837"
+  },
+  {
+    "BuildDate": "13 February 2017 - 21:47:24 UTC",
+    "ManifestId": "7169987427560345612"
+  },
+  {
+    "BuildDate": "11 February 2017 - 00:57:56 UTC",
+    "ManifestId": "7694317481478922956"
+  },
+  {
+    "BuildDate": "10 February 2017 - 01:48:05 UTC",
+    "ManifestId": "2420201992531381519"
+  },
+  {
+    "BuildDate": "3 February 2017 - 23:53:02 UTC",
+    "ManifestId": "4682896605443297458"
+  },
+  {
+    "BuildDate": "1 February 2017 - 01:33:25 UTC",
+    "ManifestId": "2184174500936477594"
+  },
+  {
+    "BuildDate": "26 January 2017 - 01:14:27 UTC",
+    "ManifestId": "151686977716385839"
+  },
+  {
+    "BuildDate": "20 January 2017 - 01:17:12 UTC",
+    "ManifestId": "8061750969870240553"
+  },
+  {
+    "BuildDate": "18 January 2017 - 23:01:59 UTC",
+    "ManifestId": "7500062053385944746"
+  },
+  {
+    "BuildDate": "18 January 2017 - 01:10:07 UTC",
+    "ManifestId": "4350859901318817364"
+  },
+  {
+    "BuildDate": "11 January 2017 - 00:18:10 UTC",
+    "ManifestId": "4426211608086196524"
+  },
+  {
+    "BuildDate": "7 January 2017 - 02:41:28 UTC",
+    "ManifestId": "1355637356417786081"
+  },
+  {
+    "BuildDate": "23 December 2016 - 02:09:33 UTC",
+    "ManifestId": "44843189150346366"
+  },
+  {
+    "BuildDate": "16 December 2016 - 19:35:04 UTC",
+    "ManifestId": "8356502470941083689"
+  },
+  {
+    "BuildDate": "9 December 2016 - 20:13:48 UTC",
+    "ManifestId": "1341823113150898819"
+  },
+  {
+    "BuildDate": "9 December 2016 - 03:11:41 UTC",
+    "ManifestId": "8224493981844824938"
+  },
+  {
+    "BuildDate": "29 November 2016 - 21:32:10 UTC",
+    "ManifestId": "1964111244192991547"
+  },
+  {
+    "BuildDate": "24 November 2016 - 02:55:54 UTC",
+    "ManifestId": "8464629802564135940"
+  },
+  {
+    "BuildDate": "23 November 2016 - 01:26:08 UTC",
+    "ManifestId": "2999110564380282122"
+  },
+  {
+    "BuildDate": "16 November 2016 - 19:34:45 UTC",
+    "ManifestId": "424546141649632564"
+  },
+  {
+    "BuildDate": "9 November 2016 - 23:25:42 UTC",
+    "ManifestId": "860756852849299734"
+  },
+  {
+    "BuildDate": "8 November 2016 - 22:55:23 UTC",
+    "ManifestId": "3009411680931499705"
+  },
+  {
+    "BuildDate": "4 November 2016 - 00:33:47 UTC",
+    "ManifestId": "976486110269581733"
+  },
+  {
+    "BuildDate": "29 October 2016 - 01:13:10 UTC",
+    "ManifestId": "5383238034238139872"
+  },
+  {
+    "BuildDate": "26 October 2016 - 20:30:17 UTC",
+    "ManifestId": "1604792277333790762"
+  },
+  {
+    "BuildDate": "18 October 2016 - 01:49:40 UTC",
+    "ManifestId": "5317305413924462757"
+  },
+  {
+    "BuildDate": "7 October 2016 - 18:37:37 UTC",
+    "ManifestId": "2501384732285060244"
+  },
+  {
+    "BuildDate": "6 October 2016 - 02:05:15 UTC",
+    "ManifestId": "1591673639619502502"
+  },
+  {
+    "BuildDate": "28 September 2016 - 23:50:46 UTC",
+    "ManifestId": "4329015347430869236"
+  },
+  {
+    "BuildDate": "21 September 2016 - 02:16:53 UTC",
+    "ManifestId": "386252387837028876"
+  },
+  {
+    "BuildDate": "21 September 2016 - 02:09:09 UTC",
+    "ManifestId": "7007068986923462121"
+  },
+  {
+    "BuildDate": "15 September 2016 - 01:23:29 UTC",
+    "ManifestId": "6639491001730954404"
+  },
+  {
+    "BuildDate": "8 September 2016 - 01:33:59 UTC",
+    "ManifestId": "394935228226334493"
+  },
+  {
+    "BuildDate": "31 August 2016 - 03:43:43 UTC",
+    "ManifestId": "3798172550462140867"
+  },
+  {
+    "BuildDate": "31 August 2016 - 03:41:47 UTC",
+    "ManifestId": "3233729662911539772"
+  },
+  {
+    "BuildDate": "24 August 2016 - 18:52:50 UTC",
+    "ManifestId": "5360232407282512201"
+  },
+  {
+    "BuildDate": "17 August 2016 - 18:41:19 UTC",
+    "ManifestId": "7115392148801672603"
+  },
+  {
+    "BuildDate": "17 August 2016 - 17:41:56 UTC",
+    "ManifestId": "8414822626868729817"
+  },
+  {
+    "BuildDate": "17 August 2016 - 00:40:29 UTC",
+    "ManifestId": "6017726618797772377"
+  },
+  {
+    "BuildDate": "11 August 2016 - 03:34:40 UTC",
+    "ManifestId": "20170328095030222"
+  },
+  {
+    "BuildDate": "11 August 2016 - 02:46:55 UTC",
+    "ManifestId": "5704849664609135853"
+  },
+  {
+    "BuildDate": "11 August 2016 - 02:36:31 UTC",
+    "ManifestId": "2459083052223685832"
+  },
+  {
+    "BuildDate": "2 August 2016 - 23:06:51 UTC",
+    "ManifestId": "356844315186453937"
+  },
+  {
+    "BuildDate": "29 July 2016 - 01:16:15 UTC",
+    "ManifestId": "3601417244482181468"
+  },
+  {
+    "BuildDate": "27 July 2016 - 02:56:04 UTC",
+    "ManifestId": "797475839536905254"
+  },
+  {
+    "BuildDate": "22 July 2016 - 00:40:14 UTC",
+    "ManifestId": "2224171743476188630"
+  },
+  {
+    "BuildDate": "22 July 2016 - 00:12:22 UTC",
+    "ManifestId": "4041085561776802553"
+  },
+  {
+    "BuildDate": "20 July 2016 - 01:48:33 UTC",
+    "ManifestId": "1105116417500379163"
+  },
+  {
+    "BuildDate": "20 July 2016 - 01:31:57 UTC",
+    "ManifestId": "3518826461438877478"
+  },
+  {
+    "BuildDate": "13 July 2016 - 03:17:11 UTC",
+    "ManifestId": "2793222674831519927"
+  },
+  {
+    "BuildDate": "13 July 2016 - 02:44:00 UTC",
+    "ManifestId": "394418314086580303"
+  },
+  {
+    "BuildDate": "8 July 2016 - 00:46:39 UTC",
+    "ManifestId": "675319925160172554"
+  },
+  {
+    "BuildDate": "6 July 2016 - 23:10:27 UTC",
+    "ManifestId": "5234716332756009057"
+  },
+  {
+    "BuildDate": "30 June 2016 - 22:40:21 UTC",
+    "ManifestId": "5937396277352677720"
+  },
+  {
+    "BuildDate": "29 June 2016 - 01:34:28 UTC",
+    "ManifestId": "7926661550074548930"
+  },
+  {
+    "BuildDate": "28 June 2016 - 23:56:39 UTC",
+    "ManifestId": "4180590405597713716"
+  }
+]
